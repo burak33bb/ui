@@ -357,7 +357,7 @@ export const changes: Change[] = [
       'https://github.com/base/contracts/blob/4848ec70d8f1062fec59470d6e731e13ece8a728/src/L2/BaseTime.sol',
     ],
     githubIssues: [],
-    specUrl: 'https://docs.base.org/base-chain/specs/upgrades/denim/200ms-native-blocks',
+    specUrl: 'https://docs.base.org/base-chain/specs/upgrades/denim/200ms-blocks',
   },
 ];
 
